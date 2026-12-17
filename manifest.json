@@ -1,0 +1,27 @@
+{
+  "name": "ゲンチコウリュウ｜交流行事の計画とプログラム",
+  "short_name": "ゲンチコウリュウ",
+  "description": "現地の学校や姉妹校との交流行事を計画します。開始時刻を入れると全部の時刻が決まるプログラム、日本語と英語・中国語をならべた配布用プログラム、司会の台本、人数のちがう2つの学校のペア・グループ分け、名札、日にちから逆算した準備表、ふりかえりシ",
+  "id": "/genchi-kouryuu/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#c2410c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
